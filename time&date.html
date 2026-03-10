@@ -9,19 +9,23 @@
 
 <body>
     <p id="para"></p>
-    <button id="result_btn" onclick="time()" oninput="date()">click</button>
+    <p id="para1"></p>
+    <button id="result_btn" onclick="time()" onmouseleave="date()">click</button>
     <script>
+        var para = document.getElementById("para")
+        var para1 = document.getElementById("para1")
         function time()
         {
        var date = new Date();
        var time =date.toLocaleTimeString();
-       document.write(time)
+       para.innerHTML=time;
         }
         function date()
         {
             var date = new Date();
             var onlydate = date.toLocaleDateString();
-            window.alert(onlydate);
+            para1.innerHTML=onlydate;
+            
         }
     </script>
 </body>
