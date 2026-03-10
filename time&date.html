@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <p id="para"></p>
+    <button id="result_btn" onclick="time()" oninput="date()">click</button>
+    <script>
+        function time()
+        {
+       var date = new Date();
+       var time =date.toLocaleTimeString();
+       document.write(time)
+        }
+        function date()
+        {
+            var date = new Date();
+            var onlydate = date.toLocaleDateString();
+            window.alert(onlydate);
+        }
+    </script>
+</body>
+
+</html>
